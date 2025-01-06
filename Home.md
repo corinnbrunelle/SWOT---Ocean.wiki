@@ -2,8 +2,7 @@ Welcome to the SWOT---Ocean wiki!
 
 Description of the satellite: https://www.eoportal.org/satellite-missions/swot#
 
-Quick data access: Ocean SWOT products
-NASA
+Quick data access: NASA Ocean SWOT products
 
 Plateform: [Earthdata Search | Earthdata Search](https://search.earthdata.nasa.gov/search/?fpj=SWOT&tl=1736182519.84!3!!&lat=-0.0703125)
 
@@ -18,7 +17,7 @@ https://hitide.podaac.earthdatacloud.nasa.gov/
 
 Data: all SWOT_L* data
 
-
+References:
 
 All information for SWOT data can be found in the [SWOT Science Data Products User Handbook](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Farchive.podaac.earthdata.nasa.gov%2Fpodaac-ops-cumulus-docs%2Fweb-misc%2Fswot_mission_docs%2FD-109532_SWOT_UserHandbook_20240502.pdf&data=05%7C02%7Ccorinne.bourgault-brunelle%40asc-csa.gc.ca%7Cfb8260aec7eb4090867708dd0ff44f97%7Cea59922fea3d4e45ba97caf826fb9335%7C0%7C0%7C638684264181203116%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BruX%2B0RZPZpDn3UhX0YcfyGfGO9ZrcVS0e2jTEBPWsU%3D&reserved=0).
 
